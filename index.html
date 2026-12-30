@@ -1,0 +1,1224 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <meta name="theme-color" content="#050304">
+    <meta name="description" content="FOR MY GIRL">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23050304'/%3E%3Cpath d='M16 26s-9.5-5.8-9.5-12.5A5.5 5.5 0 0 1 16 9.8a5.5 5.5 0 0 1 9.5 3.7C25.5 20.2 16 26 16 26z' fill='%23dd547e'/%3E%3C/svg%3E">
+
+    <title>FOR MY GIRL</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main id="app" data-scene="lock">
+
+        <div class="atmosphere" aria-hidden="true">
+            <div class="glow glow--core"></div>
+            <div class="glow glow--crimson"></div>
+            <div class="glow glow--wine"></div>
+            <div class="glow glow--halo"></div>
+        </div>
+
+        <div id="particles" aria-hidden="true"></div>
+
+        <div class="code-backdrop" aria-hidden="true">
+            <span class="cb-corner cb-corner--tl">┌── 0x2206 :: init</span>
+            <span class="cb-corner cb-corner--tr">for_my_girl.uk ──┐</span>
+            <span class="cb-corner cb-corner--bl">└── /* dark.code.art */</span>
+            <span class="cb-corner cb-corner--br">mem[01..06] ──┘</span>
+            <span class="cb-axis cb-axis--left">│<br>·<br>┼<br>·<br>│</span>
+            <span class="cb-axis cb-axis--right">│<br>·<br>┼<br>·<br>│</span>
+            <span class="cb-scale">00 ─ · ─ ┼ ─ · ─ 22 ─ · ─ 06 ─ · ─ ┼ ─ · ─ 01</span>
+        </div>
+
+        <div class="unlock-bloom" aria-hidden="true"></div>
+
+        <div class="rose-theatre-dim" id="roseTheatreDim" aria-hidden="true"></div>
+
+        <div class="scene-lock portal-scene" id="lockScene" data-lock-state="sealed" aria-label="Запечатаний портал">
+
+            <!-- ПЛАН 1: Архитектурное окружение заброшенного собора (статический SVG — 0мс/кадр) -->
+            <div class="portal-env" aria-hidden="true">
+                <svg class="portal-env-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+                    <defs>
+                        <linearGradient id="vaultFade" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#190810" stop-opacity="0.78"/>
+                            <stop offset="56%" stop-color="#0b0408" stop-opacity="0.4"/>
+                            <stop offset="100%" stop-color="#020102" stop-opacity="0"/>
+                        </linearGradient>
+                        <linearGradient id="vaultPillarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#050204" stop-opacity="0.96"/>
+                            <stop offset="38%" stop-color="#1c0e15" stop-opacity="0.72"/>
+                            <stop offset="70%" stop-color="#0c0508" stop-opacity="0.9"/>
+                            <stop offset="100%" stop-color="#040203" stop-opacity="0.98"/>
+                        </linearGradient>
+                        <linearGradient id="floorGlowGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+                            <stop offset="0%" stop-color="#701334" stop-opacity="0.3"/>
+                            <stop offset="46%" stop-color="#340716" stop-opacity="0.11"/>
+                            <stop offset="100%" stop-color="#040203" stop-opacity="0"/>
+                        </linearGradient>
+                        <pattern id="stoneTile" width="120" height="60" patternUnits="userSpaceOnUse">
+                            <rect width="120" height="60" fill="none" stroke="rgba(148,78,100,0.075)" stroke-width="0.9"/>
+                            <line x1="60" y1="0" x2="60" y2="30" stroke="rgba(148,78,100,0.06)" stroke-width="0.8"/>
+                            <line x1="0" y1="30" x2="120" y2="30" stroke="rgba(148,78,100,0.06)" stroke-width="0.8"/>
+                            <line x1="18" y1="12" x2="36" y2="22" stroke="rgba(0,0,0,0.34)" stroke-width="0.7"/>
+                            <line x1="86" y1="42" x2="104" y2="47" stroke="rgba(220,160,180,0.035)" stroke-width="0.5"/>
+                        </pattern>
+                    </defs>
+
+                    <!-- Каменная кладка стен святилища -->
+                    <rect x="0" y="0" width="1440" height="758" fill="url(#stoneTile)" opacity="0.7"/>
+
+                    <!-- Ребристые своды верхнего яруса -->
+                    <g fill="none" stroke-linecap="round">
+                        <path d="M120,0 Q720,276 1320,0" stroke="rgba(216,91,124,0.12)" stroke-width="2.4"/>
+                        <path d="M240,0 Q720,206 1200,0" stroke="rgba(168,32,74,0.14)" stroke-width="1.2"/>
+                        <path d="M0,136 Q350,360 720,14 Q1090,360 1440,136" stroke="rgba(146,42,74,0.1)" stroke-width="1.6"/>
+                        <path d="M0,0 L420,336 M1440,0 L1020,336" stroke="rgba(138,76,96,0.09)" stroke-width="1.1"/>
+                    </g>
+
+                    <!-- Дальние контрфорсы и тяжёлые колонны нефа -->
+                    <path d="M0,900 L0,0 L248,0 L248,252 Q154,152 64,268 L64,900 Z" fill="url(#vaultFade)"/>
+                    <path d="M1440,900 L1440,0 L1192,0 L1192,252 Q1286,152 1376,268 L1376,900 Z" fill="url(#vaultFade)"/>
+                    <g opacity="0.88">
+                        <rect x="10" y="0" width="70" height="900" fill="url(#vaultPillarGrad)"/>
+                        <rect x="164" y="0" width="48" height="900" fill="url(#vaultPillarGrad)"/>
+                        <rect x="1360" y="0" width="70" height="900" fill="url(#vaultPillarGrad)"/>
+                        <rect x="1228" y="0" width="48" height="900" fill="url(#vaultPillarGrad)"/>
+                        <!-- Карнизы, пояски и сколы -->
+                        <rect x="6" y="212" width="212" height="12" fill="#180d13" stroke="rgba(196,136,154,0.14)" stroke-width="0.9"/>
+                        <rect x="6" y="538" width="212" height="10" fill="#140a0f" stroke="rgba(196,136,154,0.12)" stroke-width="0.9"/>
+                        <rect x="1222" y="212" width="212" height="12" fill="#180d13" stroke="rgba(196,136,154,0.14)" stroke-width="0.9"/>
+                        <rect x="1222" y="538" width="212" height="10" fill="#140a0f" stroke="rgba(196,136,154,0.12)" stroke-width="0.9"/>
+                    </g>
+
+                    <!-- Слепые стрельчатые готические ниши с розетками -->
+                    <g fill="none" stroke="rgba(196,102,130,0.13)" stroke-width="1.3">
+                        <path d="M240,762 L240,264 Q302,148 364,264 L364,762"/>
+                        <path d="M256,762 L256,280 Q302,188 348,280 L348,762" stroke="rgba(146,42,74,0.14)" stroke-width="0.9"/>
+                        <line x1="302" y1="264" x2="302" y2="758" stroke="rgba(146,42,74,0.09)"/>
+                        <circle cx="302" cy="236" r="16" stroke="rgba(196,126,148,0.16)"/>
+                        <circle cx="302" cy="236" r="7" stroke="rgba(168,32,74,0.18)"/>
+
+                        <path d="M1076,762 L1076,264 Q1138,148 1200,264 L1200,762"/>
+                        <path d="M1092,762 L1092,280 Q1138,188 1184,280 L1184,762" stroke="rgba(146,42,74,0.14)" stroke-width="0.9"/>
+                        <line x1="1138" y1="264" x2="1138" y2="758" stroke="rgba(146,42,74,0.09)"/>
+                        <circle cx="1138" cy="236" r="16" stroke="rgba(196,126,148,0.16)"/>
+                        <circle cx="1138" cy="236" r="7" stroke="rgba(168,32,74,0.18)"/>
+                    </g>
+
+                    <!-- Трещины времени в кладке -->
+                    <g fill="none" stroke="rgba(0,0,0,0.52)" stroke-width="1.2">
+                        <path d="M226,408 L244,424 L238,448 L252,462"/>
+                        <path d="M1210,362 L1194,378 L1202,398 L1188,414"/>
+                    </g>
+
+                    <!-- Перспективный каменный пол -->
+                    <line x1="0" y1="756" x2="1440" y2="756" stroke="rgba(196,112,138,0.18)" stroke-width="1.4"/>
+                    <rect x="0" y="756" width="1440" height="144" fill="url(#floorGlowGrad)"/>
+                    <g stroke="rgba(168,54,88,0.11)" stroke-width="1">
+                        <line x1="0" y1="888" x2="520" y2="756"/>
+                        <line x1="190" y1="900" x2="590" y2="756"/>
+                        <line x1="430" y1="900" x2="650" y2="756"/>
+                        <line x1="720" y1="900" x2="720" y2="756" stroke="rgba(221,84,126,0.2)"/>
+                        <line x1="1010" y1="900" x2="790" y2="756"/>
+                        <line x1="1250" y1="900" x2="850" y2="756"/>
+                        <line x1="1440" y1="888" x2="920" y2="756"/>
+                        <line x1="170" y1="786" x2="1270" y2="786"/>
+                        <line x1="90" y1="824" x2="1350" y2="824"/>
+                        <line x1="10" y1="868" x2="1430" y2="868"/>
+                    </g>
+                </svg>
+                <div class="portal-vault-beam portal-vault-beam--left"></div>
+                <div class="portal-vault-beam portal-vault-beam--right"></div>
+                <div class="portal-backlight"></div>
+                <div class="portal-haze"></div>
+            </div>
+
+            <div class="portal-camera" id="portalCamera">
+
+                <div class="portal-monolith" id="portalMonolith">
+
+                    <!-- Мягкое отражение портала и щели на полу -->
+                    <div class="portal-floor-glow" aria-hidden="true"></div>
+
+                    <!-- Массивные кованые контрфорсы (растягиваются на любую высоту мобильного экрана без искажения!) -->
+                    <div class="portal-buttress portal-buttress--left" aria-hidden="true">
+                        <span class="buttress-band buttress-band--1"></span>
+                        <span class="buttress-band buttress-band--2"></span>
+                        <span class="buttress-band buttress-band--3"></span>
+                        <span class="buttress-slit"></span>
+                    </div>
+                    <div class="portal-buttress portal-buttress--right" aria-hidden="true">
+                        <span class="buttress-band buttress-band--1"></span>
+                        <span class="buttress-band buttress-band--2"></span>
+                        <span class="buttress-band buttress-band--3"></span>
+                        <span class="buttress-slit"></span>
+                    </div>
+
+                    <!-- ПЛАН 2: Архитектурная готическая рама, перемычка, колонны и порог -->
+                    <div class="portal-frame" aria-hidden="true">
+                        <div class="portal-lintel">
+                            <span class="portal-lintel-glyph" id="portalLintelGlyph">╔═══[ GATE :: SEALED ]═══╗</span>
+                            <div class="portal-title-plate">
+                                <h1>FOR MY GIRL</h1>
+                                <p>НАШ МАЛЕНЬКИЙ СВІТ</p>
+                            </div>
+                        </div>
+
+                        <div class="portal-pillar portal-pillar--left">
+                            <span class="pillar-cap"></span>
+                            <span class="pillar-flute"></span>
+                            <span class="pillar-hinge pillar-hinge--top"></span>
+                            <span class="pillar-hinge pillar-hinge--mid"></span>
+                            <span class="pillar-hinge pillar-hinge--bot"></span>
+                            <span class="portal-pillar-code">┌<br>│<br>s<br>e<br>┼<br>a<br>l<br>│<br>i<br>d<br>┼<br>│<br>└</span>
+                            <span class="pillar-plinth"></span>
+                        </div>
+                        <div class="portal-pillar portal-pillar--right">
+                            <span class="pillar-cap"></span>
+                            <span class="pillar-flute"></span>
+                            <span class="pillar-hinge pillar-hinge--top"></span>
+                            <span class="pillar-hinge pillar-hinge--mid"></span>
+                            <span class="pillar-hinge pillar-hinge--bot"></span>
+                            <span class="portal-pillar-code">┐<br>│<br>g<br>a<br>┼<br>t<br>e<br>│<br>o<br>n<br>┼<br>│<br>┘</span>
+                            <span class="pillar-plinth"></span>
+                        </div>
+
+                        <div class="portal-threshold">
+                            <span class="portal-threshold-code" id="portalThresholdCode">╚══ // gate.sealed(true) ══╝</span>
+                        </div>
+                    </div>
+
+                    <!-- ВЕРХНЕЕ ГОТИЧЕСКОЕ НАВЕРШИЕ (не растягивается на высоких смартфонах!) -->
+                    <svg class="portal-crown-svg" viewBox="-46 -98 572 132" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="archSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#453039"/>
+                                <stop offset="28%" stop-color="#21161c"/>
+                                <stop offset="68%" stop-color="#0d080b"/>
+                                <stop offset="100%" stop-color="#322129"/>
+                            </linearGradient>
+                            <linearGradient id="agedBronze" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#b49aa2"/>
+                                <stop offset="32%" stop-color="#645057"/>
+                                <stop offset="66%" stop-color="#2d2127"/>
+                                <stop offset="100%" stop-color="#876d75"/>
+                            </linearGradient>
+                            <linearGradient id="archGlowLine" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#a8204a" stop-opacity="0"/>
+                                <stop offset="22%" stop-color="#dd547e" stop-opacity="0.52"/>
+                                <stop offset="50%" stop-color="#ffe6ef" stop-opacity="0.92"/>
+                                <stop offset="78%" stop-color="#dd547e" stop-opacity="0.52"/>
+                                <stop offset="100%" stop-color="#a8204a" stop-opacity="0"/>
+                            </linearGradient>
+                            <radialGradient id="keystoneCore" cx="50%" cy="45%" r="55%">
+                                <stop offset="0%" stop-color="#fff5f9"/>
+                                <stop offset="36%" stop-color="#dd547e"/>
+                                <stop offset="78%" stop-color="#580e28"/>
+                                <stop offset="100%" stop-color="#14060c"/>
+                            </radialGradient>
+                        </defs>
+
+                        <!-- Ступенчатый готический тимпан и внешнее обрамление -->
+                        <path d="M-36,34 L-36,12 L16,-20 L98,-20 L166,-52 L240,-90 L314,-52 L382,-20 L464,-20 L516,12 L516,34 L484,34 L484,18 L450,4 L362,4 L240,-58 L118,4 L30,4 L-4,18 L-4,34 Z"
+                              fill="url(#archSteel)" stroke="rgba(224,166,184,0.32)" stroke-width="1.2"/>
+                        <!-- Кованые декоративные шипы вдоль гребня кровли -->
+                        <g fill="url(#agedBronze)" opacity="0.88">
+                            <path d="M134,-36 L138,-48 L142,-39 Z"/>
+                            <path d="M178,-56 L182,-68 L186,-59 Z"/>
+                            <path d="M294,-59 L298,-68 L302,-56 Z"/>
+                            <path d="M338,-39 L342,-48 L346,-36 Z"/>
+                        </g>
+
+                        <!-- Внутренний резной тимпан -->
+                        <path d="M10,4 L118,4 L240,-58 L362,4 L470,4 L470,22 L10,22 Z" fill="#0d070a" stroke="rgba(168,94,118,0.28)" stroke-width="1"/>
+
+                        <!-- Многослойная готическая аркатура, розетка и нервюры -->
+                        <g fill="none" stroke="rgba(216,156,174,0.28)" stroke-width="1.05">
+                            <path d="M126,6 Q182,-24 240,-44 Q298,-24 354,6"/>
+                            <path d="M156,10 Q198,-12 240,-28 Q282,-12 324,10" stroke="url(#archGlowLine)" stroke-width="1.4"/>
+                            <line x1="176" y1="-16" x2="176" y2="6"/>
+                            <line x1="304" y1="-16" x2="304" y2="6"/>
+                            <line x1="208" y1="-34" x2="208" y2="6"/>
+                            <line x1="272" y1="-34" x2="272" y2="6"/>
+                            <!-- Боковые готические медальоны тимпана -->
+                            <circle cx="152" cy="-3" r="6" stroke="url(#agedBronze)" stroke-width="0.95"/>
+                            <circle cx="152" cy="-3" r="2" fill="#a8204a"/>
+                            <circle cx="192" cy="-8" r="6.5" stroke="rgba(216,162,180,0.42)"/>
+                            <circle cx="288" cy="-8" r="6.5" stroke="rgba(216,162,180,0.42)"/>
+                            <circle cx="328" cy="-3" r="6" stroke="url(#agedBronze)" stroke-width="0.95"/>
+                            <circle cx="328" cy="-3" r="2" fill="#a8204a"/>
+                            <!-- Линии трещин/следов времени -->
+                            <path d="M88,-6 L96,2 L92,10" stroke="rgba(0,0,0,0.68)" stroke-width="1"/>
+                            <path d="M392,-4 L384,3 L388,11" stroke="rgba(0,0,0,0.68)" stroke-width="1"/>
+                        </g>
+
+                        <!-- Концентрические линии архивольта -->
+                        <path d="M16,18 Q122,-18 240,-52 Q358,-18 464,18" fill="none" stroke="rgba(224,166,184,0.24)" stroke-width="1.2"/>
+
+                        <!-- Главные готические шпили-пинакли над колоннами -->
+                        <g>
+                            <path d="M-16,34 L4,-52 L24,34 Z" fill="url(#archSteel)" stroke="rgba(224,156,178,0.36)" stroke-width="1.1"/>
+                            <path d="M4,-52 L4,34" stroke="rgba(255,224,236,0.2)" stroke-width="1"/>
+                            <path d="M-6,-2 L-14,-8 M14,-2 L22,-8 M-10,18 L-18,12 M18,18 L26,12" stroke="url(#agedBronze)" stroke-width="1.3" stroke-linecap="round"/>
+                            <circle cx="4" cy="-57" r="3.6" fill="url(#agedBronze)" stroke="#ffe6ef" stroke-width="0.6"/>
+                            <circle cx="4" cy="-57" r="1.4" fill="#ffe6ef"/>
+
+                            <path d="M456,34 L476,-52 L496,34 Z" fill="url(#archSteel)" stroke="rgba(224,156,178,0.36)" stroke-width="1.1"/>
+                            <path d="M476,-52 L476,34" stroke="rgba(255,224,236,0.2)" stroke-width="1"/>
+                            <path d="M466,-2 L458,-8 M486,-2 L494,-8 M462,18 L454,12 M490,18 L498,12" stroke="url(#agedBronze)" stroke-width="1.3" stroke-linecap="round"/>
+                            <circle cx="476" cy="-57" r="3.6" fill="url(#agedBronze)" stroke="#ffe6ef" stroke-width="0.6"/>
+                            <circle cx="476" cy="-57" r="1.4" fill="#ffe6ef"/>
+
+                            <!-- Малые крайние шпили на контрфорсах -->
+                            <path d="M-38,34 L-24,-22 L-10,34 Z" fill="#180f14" stroke="rgba(196,136,154,0.28)" stroke-width="0.9"/>
+                            <circle cx="-24" cy="-25" r="2.2" fill="#8f757e"/>
+                            <path d="M490,34 L504,-22 L518,34 Z" fill="#180f14" stroke="rgba(196,136,154,0.28)" stroke-width="0.9"/>
+                            <circle cx="504" cy="-25" r="2.2" fill="#8f757e"/>
+                        </g>
+
+                        <!-- Центральный замковый камень с медальонной розеткой -->
+                        <g transform="translate(240,-38)">
+                            <polygon points="0,-34 26,-10 18,24 -18,24 -26,-10" fill="url(#archSteel)" stroke="url(#agedBronze)" stroke-width="1.5"/>
+                            <polygon points="0,-25 17,-7 12,16 -12,16 -17,-7" fill="#0d0609" stroke="rgba(216,91,124,0.46)" stroke-width="1"/>
+                            <circle cx="0" cy="-2" r="11.5" fill="#0a0407" stroke="url(#agedBronze)" stroke-width="1.2"/>
+                            <path d="M0,-13.5 L0,9.5 M-11.5,-2 L11.5,-2 M-8,-10 L8,6 M8,-10 L-8,6" stroke="rgba(232,168,188,0.46)" stroke-width="0.9"/>
+                            <circle cx="0" cy="-2" r="5" fill="url(#keystoneCore)"/>
+                            <path d="M-3.5,-34 L0,-52 L3.5,-34 Z" fill="url(#agedBronze)"/>
+                        </g>
+                    </svg>
+
+                    <!-- НИЖНИЙ СТУПЕНЧАТЫЙ ЦОКОЛЬ (не растягивается на мобильных!) -->
+                    <svg class="portal-plinth-svg" viewBox="-52 0 584 44" preserveAspectRatio="xMidYMin meet" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="plinthSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#453039"/>
+                                <stop offset="28%" stop-color="#21161c"/>
+                                <stop offset="68%" stop-color="#0d080b"/>
+                                <stop offset="100%" stop-color="#322129"/>
+                            </linearGradient>
+                            <linearGradient id="plinthGlowLine" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#a8204a" stop-opacity="0"/>
+                                <stop offset="22%" stop-color="#dd547e" stop-opacity="0.52"/>
+                                <stop offset="50%" stop-color="#ffe6ef" stop-opacity="0.92"/>
+                                <stop offset="78%" stop-color="#dd547e" stop-opacity="0.52"/>
+                                <stop offset="100%" stop-color="#a8204a" stop-opacity="0"/>
+                            </linearGradient>
+                        </defs>
+                        <rect x="-18" y="0" width="516" height="12" rx="1.5" fill="url(#plinthSteel)" stroke="rgba(224,156,178,0.28)" stroke-width="0.9"/>
+                        <rect x="-34" y="11" width="548" height="12" rx="1.5" fill="#130a0e" stroke="rgba(168,72,102,0.28)" stroke-width="0.9"/>
+                        <rect x="-48" y="22" width="576" height="14" rx="2" fill="#090407" stroke="rgba(130,36,68,0.28)" stroke-width="0.9"/>
+                        <!-- Кованые скобы и светящаяся щель в цоколе -->
+                        <line x1="76" y1="6" x2="404" y2="6" stroke="url(#plinthGlowLine)" stroke-width="1.3"/>
+                        <g fill="#7c636b" stroke="#080406" stroke-width="0.6">
+                            <circle cx="-4" cy="6" r="2"/><circle cx="28" cy="6" r="2"/><circle cx="452" cy="6" r="2"/><circle cx="484" cy="6" r="2"/>
+                            <rect x="208" y="14" width="64" height="5" rx="1" fill="#070204" stroke="rgba(221,84,126,0.35)" stroke-width="0.7"/>
+                        </g>
+                    </svg>
+
+                    <!-- ПЛАН 3–4: Глубина портала, вихрь и массивные детализированные 3D-створки -->
+                    <div class="portal-aperture" id="portalAperture">
+                        <canvas class="portal-vortex-canvas" id="portalVortexCanvas" aria-hidden="true"></canvas>
+                        <div class="portal-aperture-vignette" aria-hidden="true"></div>
+
+                        <div class="portal-doors" id="portalDoors">
+                            <!-- ЛЕВАЯ СТВОРКА -->
+                            <div class="portal-door portal-door--left" id="portalDoorLeft" aria-hidden="true">
+                                <div class="door-surface">
+                                    <svg class="door-tracery-svg" viewBox="0 0 196 488" preserveAspectRatio="none">
+                                        <defs>
+                                            <linearGradient id="doorBandL" x1="0%" y1="0%" x2="0%" y2="100%">
+                                                <stop offset="0%" stop-color="#563f49"/>
+                                                <stop offset="44%" stop-color="#24181e"/>
+                                                <stop offset="100%" stop-color="#0f090c"/>
+                                            </linearGradient>
+                                            <linearGradient id="doorEdgeGlowL" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                <stop offset="0%" stop-color="#a8204a" stop-opacity="0"/>
+                                                <stop offset="82%" stop-color="#a8204a" stop-opacity="0.08"/>
+                                                <stop offset="100%" stop-color="#dd547e" stop-opacity="0.4"/>
+                                            </linearGradient>
+                                            <pattern id="doorBrushL" width="16" height="40" patternUnits="userSpaceOnUse">
+                                                <line x1="3" y1="0" x2="3" y2="40" stroke="rgba(255,224,236,0.028)" stroke-width="0.6"/>
+                                                <line x1="11" y1="0" x2="11" y2="40" stroke="rgba(0,0,0,0.26)" stroke-width="0.7"/>
+                                                <line x1="0" y1="14" x2="16" y2="19" stroke="rgba(255,214,228,0.022)" stroke-width="0.5"/>
+                                                <circle cx="9" cy="30" r="0.6" fill="rgba(120,44,64,0.16)"/>
+                                            </pattern>
+                                        </defs>
+
+                                        <rect x="0" y="0" width="196" height="488" fill="url(#doorBrushL)"/>
+                                        <rect x="0" y="0" width="196" height="488" fill="url(#doorEdgeGlowL)"/>
+
+                                        <!-- Утопленные стальные рамы и фаски -->
+                                        <rect x="4" y="5" width="188" height="478" fill="none" stroke="rgba(14,6,10,0.94)" stroke-width="6"/>
+                                        <rect x="8" y="9" width="180" height="470" fill="none" stroke="rgba(210,148,168,0.26)" stroke-width="1"/>
+                                        <path d="M16,470 L16,56 Q98,8 180,56 L180,470 Z" fill="rgba(6,3,5,0.48)" stroke="rgba(220,152,174,0.28)" stroke-width="1.4"/>
+                                        <path d="M26,460 L26,66 Q98,26 170,66 L170,460 Z" fill="none" stroke="rgba(164,52,86,0.32)" stroke-width="1"/>
+
+                                        <!-- Верхняя стрельчатая филёнка с готической решёткой и квадрифолием -->
+                                        <path d="M34,148 L34,76 Q98,38 162,76 L162,148 Z" fill="rgba(10,5,8,0.68)" stroke="rgba(196,136,154,0.26)" stroke-width="1"/>
+                                        <g stroke="rgba(206,128,152,0.24)" stroke-width="0.9" fill="none">
+                                            <path d="M62,148 L62,70 Q98,50 134,70 L134,148"/>
+                                            <line x1="98" y1="50" x2="98" y2="148"/>
+                                            <line x1="34" y1="112" x2="162" y2="112" stroke="rgba(168,94,118,0.2)"/>
+                                            <circle cx="98" cy="92" r="18"/>
+                                            <circle cx="98" cy="92" r="10" stroke="rgba(221,84,126,0.34)"/>
+                                            <path d="M98,72 L114,92 L98,112 L82,92 Z" stroke="rgba(221,84,126,0.3)"/>
+                                        </g>
+
+                                        <!-- Угловые усиленные накладки вверху -->
+                                        <polygon points="10,10 42,10 10,42" fill="#2c1d24" stroke="rgba(224,166,184,0.3)" stroke-width="0.8"/>
+                                        <polygon points="186,10 154,10 186,42" fill="#2c1d24" stroke="rgba(224,166,184,0.3)" stroke-width="0.8"/>
+
+                                        <!-- Нижняя бронированная филёнка с X-рёбрами и ромбовидным щитком -->
+                                        <rect x="32" y="340" width="132" height="114" fill="rgba(8,4,6,0.74)" stroke="rgba(196,136,154,0.26)" stroke-width="1.1"/>
+                                        <g stroke="rgba(206,142,162,0.22)" stroke-width="1.1">
+                                            <line x1="32" y1="340" x2="164" y2="454"/>
+                                            <line x1="164" y1="340" x2="32" y2="454"/>
+                                            <rect x="48" y="356" width="100" height="82" fill="rgba(16,8,12,0.64)" stroke="rgba(168,62,92,0.28)"/>
+                                            <polygon points="98,366 134,397 98,428 62,397" fill="rgba(22,10,16,0.76)" stroke="rgba(221,84,126,0.34)"/>
+                                            <circle cx="98" cy="397" r="7" fill="#180b12" stroke="rgba(232,168,188,0.42)"/>
+                                        </g>
+                                        <!-- Вертикальные кованые каннелюры ниже филёнки -->
+                                        <g stroke="rgba(255,224,236,0.06)" stroke-width="0.8">
+                                            <line x1="56" y1="454" x2="56" y2="478"/>
+                                            <line x1="98" y1="454" x2="98" y2="478"/>
+                                            <line x1="140" y1="454" x2="140" y2="478"/>
+                                        </g>
+
+                                        <!-- Парная центральная полурозетка-медальон -->
+                                        <g transform="translate(196,244)">
+                                            <path d="M0,-78 A78,78 0 0,0 0,78" fill="rgba(18,6,11,0.82)" stroke="rgba(224,166,184,0.44)" stroke-width="1.8"/>
+                                            <path d="M0,-62 A62,62 0 0,0 0,62" fill="none" stroke="rgba(221,84,126,0.56)" stroke-width="1.2" stroke-dasharray="7 4"/>
+                                            <path d="M0,-44 A44,44 0 0,0 0,44" fill="none" stroke="rgba(216,156,174,0.42)" stroke-width="1.1"/>
+                                            <line x1="0" y1="0" x2="-76" y2="0" stroke="rgba(224,166,184,0.36)" stroke-width="1"/>
+                                            <line x1="0" y1="0" x2="-66" y2="-38" stroke="rgba(224,166,184,0.3)" stroke-width="0.95"/>
+                                            <line x1="0" y1="0" x2="-66" y2="38" stroke="rgba(224,166,184,0.3)" stroke-width="0.95"/>
+                                            <line x1="0" y1="0" x2="-38" y2="-66" stroke="rgba(224,166,184,0.3)" stroke-width="0.95"/>
+                                            <line x1="0" y1="0" x2="-38" y2="66" stroke="rgba(224,166,184,0.3)" stroke-width="0.95"/>
+                                        </g>
+
+                                        <!-- 4 массивные кованые горизонтальные стяжки с заклёпками разных размеров -->
+                                        <g>
+                                            <rect x="0" y="64" width="166" height="10" fill="url(#doorBandL)" stroke="rgba(216,156,174,0.22)" stroke-width="0.7"/>
+                                            <rect x="0" y="156" width="192" height="15" fill="url(#doorBandL)" stroke="rgba(224,166,184,0.28)" stroke-width="0.9"/>
+                                            <rect x="0" y="236" width="132" height="16" fill="url(#doorBandL)" stroke="rgba(224,166,184,0.26)" stroke-width="0.9"/>
+                                            <rect x="0" y="316" width="192" height="15" fill="url(#doorBandL)" stroke="rgba(224,166,184,0.28)" stroke-width="0.9"/>
+                                            <polygon points="184,152 195,163.5 184,175 174,163.5" fill="#2f2027" stroke="rgba(240,178,198,0.32)" stroke-width="0.8"/>
+                                            <polygon points="184,312 195,323.5 184,335 174,323.5" fill="#2f2027" stroke="rgba(240,178,198,0.32)" stroke-width="0.8"/>
+                                            <g fill="#947a82" stroke="#080406" stroke-width="0.6">
+                                                <circle cx="14" cy="69" r="2"/><circle cx="64" cy="69" r="1.7"/><circle cx="122" cy="69" r="1.7"/><circle cx="154" cy="69" r="2"/>
+                                                <circle cx="14" cy="163.5" r="2.6"/><circle cx="48" cy="163.5" r="2"/><circle cx="98" cy="163.5" r="2.3"/><circle cx="148" cy="163.5" r="2"/>
+                                                <circle cx="14" cy="244" r="2.6"/><circle cx="56" cy="244" r="2"/><circle cx="102" cy="244" r="2.3"/>
+                                                <circle cx="14" cy="323.5" r="2.6"/><circle cx="48" cy="323.5" r="2"/><circle cx="98" cy="323.5" r="2.3"/><circle cx="148" cy="323.5" r="2"/>
+                                            </g>
+                                        </g>
+
+                                        <!-- Следы износа, царапины и тёмное окисление -->
+                                        <g stroke="rgba(255,228,236,0.09)" stroke-width="0.65" stroke-linecap="round">
+                                            <line x1="28" y1="208" x2="68" y2="219"/>
+                                            <line x1="126" y1="124" x2="154" y2="115"/>
+                                            <line x1="40" y1="418" x2="82" y2="407"/>
+                                            <line x1="140" y1="376" x2="164" y2="394"/>
+                                        </g>
+                                        <path d="M36,192 L78,192 L88,204 M160,192 L118,192 L108,204 M36,304 L78,304 L92,292" fill="none" stroke="rgba(221,84,126,0.24)" stroke-width="0.8"/>
+                                    </svg>
+                                    <div class="door-panel door-panel--top">
+                                        <span class="door-etch">// gate.01 · sealed</span>
+                                    </div>
+                                    <div class="door-panel door-panel--bot">
+                                        <span class="door-rune">├──┴──┤<br>│ lock │<br>└─────┘</span>
+                                    </div>
+                                    <div class="door-edge-trim"></div>
+                                </div>
+                                <div class="door-thickness"></div>
+                            </div>
+
+                            <!-- ПРАВАЯ СТВОРКА -->
+                            <div class="portal-door portal-door--right" id="portalDoorRight" aria-hidden="true">
+                                <div class="door-surface">
+                                    <svg class="door-tracery-svg" viewBox="0 0 196 488" preserveAspectRatio="none">
+                                        <defs>
+                                            <linearGradient id="doorBandR" x1="0%" y1="0%" x2="0%" y2="100%">
+                                                <stop offset="0%" stop-color="#563f49"/>
+                                                <stop offset="44%" stop-color="#24181e"/>
+                                                <stop offset="100%" stop-color="#0f090c"/>
+                                            </linearGradient>
+                                            <linearGradient id="doorEdgeGlowR" x1="100%" y1="0%" x2="0%" y2="0%">
+                                                <stop offset="0%" stop-color="#a8204a" stop-opacity="0"/>
+                                                <stop offset="82%" stop-color="#a8204a" stop-opacity="0.08"/>
+                                                <stop offset="100%" stop-color="#dd547e" stop-opacity="0.4"/>
+                                            </linearGradient>
+                                            <pattern id="doorBrushR" width="16" height="40" patternUnits="userSpaceOnUse">
+                                                <line x1="5" y1="0" x2="5" y2="40" stroke="rgba(255,224,236,0.028)" stroke-width="0.6"/>
+                                                <line x1="13" y1="0" x2="13" y2="40" stroke="rgba(0,0,0,0.26)" stroke-width="0.7"/>
+                                                <line x1="0" y1="22" x2="16" y2="17" stroke="rgba(255,214,228,0.022)" stroke-width="0.5"/>
+                                                <circle cx="7" cy="11" r="0.6" fill="rgba(120,44,64,0.16)"/>
+                                            </pattern>
+                                        </defs>
+
+                                        <rect x="0" y="0" width="196" height="488" fill="url(#doorBrushR)"/>
+                                        <rect x="0" y="0" width="196" height="488" fill="url(#doorEdgeGlowR)"/>
+
+                                        <rect x="4" y="5" width="188" height="478" fill="none" stroke="rgba(14,6,10,0.94)" stroke-width="6"/>
+                                        <rect x="8" y="9" width="180" height="470" fill="none" stroke="rgba(210,148,168,0.26)" stroke-width="1"/>
+                                        <path d="M16,470 L16,56 Q98,8 180,56 L180,470 Z" fill="rgba(6,3,5,0.48)" stroke="rgba(220,152,174,0.28)" stroke-width="1.4"/>
+                                        <path d="M26,460 L26,66 Q98,26 170,66 L170,460 Z" fill="none" stroke="rgba(164,52,86,0.32)" stroke-width="1"/>
+
+                                        <path d="M34,148 L34,76 Q98,38 162,76 L162,148 Z" fill="rgba(10,5,8,0.68)" stroke="rgba(196,136,154,0.26)" stroke-width="1"/>
+                                        <g stroke="rgba(206,128,152,0.24)" stroke-width="0.9" fill="none">
+                                            <path d="M62,148 L62,70 Q98,50 134,70 L134,148"/>
+                                            <line x1="98" y1="50" x2="98" y2="148"/>
+                                            <line x1="34" y1="112" x2="162" y2="112" stroke="rgba(168,94,118,0.2)"/>
+                                            <circle cx="98" cy="92" r="18"/>
+                                            <circle cx="98" cy="92" r="10" stroke="rgba(221,84,126,0.34)"/>
+                                            <path d="M98,72 L114,92 L98,112 L82,92 Z" stroke="rgba(221,84,126,0.3)"/>
+                                        </g>
+
+                                        <polygon points="10,10 42,10 10,42" fill="#2c1d24" stroke="rgba(224,166,184,0.3)" stroke-width="0.8"/>
+                                        <polygon points="186,10 154,10 186,42" fill="#2c1d24" stroke="rgba(224,166,184,0.3)" stroke-width="0.8"/>
+
+                                        <rect x="32" y="340" width="132" height="114" fill="rgba(8,4,6,0.74)" stroke="rgba(196,136,154,0.26)" stroke-width="1.1"/>
+                                        <g stroke="rgba(206,142,162,0.22)" stroke-width="1.1">
+                                            <line x1="32" y1="340" x2="164" y2="454"/>
+                                            <line x1="164" y1="340" x2="32" y2="454"/>
+                                            <rect x="48" y="356" width="100" height="82" fill="rgba(16,8,12,0.64)" stroke="rgba(168,62,92,0.28)"/>
+                                            <polygon points="98,366 134,397 98,428 62,397" fill="rgba(22,10,16,0.76)" stroke="rgba(221,84,126,0.34)"/>
+                                            <circle cx="98" cy="397" r="7" fill="#180b12" stroke="rgba(232,168,188,0.42)"/>
+                                        </g>
+                                        <g stroke="rgba(255,224,236,0.06)" stroke-width="0.8">
+                                            <line x1="56" y1="454" x2="56" y2="478"/>
+                                            <line x1="98" y1="454" x2="98" y2="478"/>
+                                            <line x1="140" y1="454" x2="140" y2="478"/>
+                                        </g>
+
+                                        <g transform="translate(0,244)">
+                                            <path d="M0,-78 A78,78 0 0,1 0,78" fill="rgba(18,6,11,0.82)" stroke="rgba(224,166,184,0.44)" stroke-width="1.8"/>
+                                            <path d="M0,-62 A62,62 0 0,1 0,62" fill="none" stroke="rgba(221,84,126,0.56)" stroke-width="1.2" stroke-dasharray="7 4"/>
+                                            <path d="M0,-44 A44,44 0 0,1 0,44" fill="none" stroke="rgba(216,156,174,0.42)" stroke-width="1.1"/>
+                                            <line x1="0" y1="0" x2="76" y2="0" stroke="rgba(224,166,184,0.36)" stroke-width="1"/>
+                                            <line x1="0" y1="0" x2="66" y2="-38" stroke="rgba(224,166,184,0.3)" stroke-width="0.95"/>
+                                            <line x1="0" y1="0" x2="66" y2="38" stroke="rgba(224,166,184,0.3)" stroke-width="0.95"/>
+                                            <line x1="0" y1="0" x2="38" y2="-66" stroke="rgba(224,166,184,0.3)" stroke-width="0.95"/>
+                                            <line x1="0" y1="0" x2="38" y2="66" stroke="rgba(224,166,184,0.3)" stroke-width="0.95"/>
+                                        </g>
+
+                                        <g>
+                                            <rect x="30" y="64" width="166" height="10" fill="url(#doorBandR)" stroke="rgba(216,156,174,0.22)" stroke-width="0.7"/>
+                                            <rect x="4" y="156" width="192" height="15" fill="url(#doorBandR)" stroke="rgba(224,166,184,0.28)" stroke-width="0.9"/>
+                                            <rect x="64" y="236" width="132" height="16" fill="url(#doorBandR)" stroke="rgba(224,166,184,0.26)" stroke-width="0.9"/>
+                                            <rect x="4" y="316" width="192" height="15" fill="url(#doorBandR)" stroke="rgba(224,166,184,0.28)" stroke-width="0.9"/>
+                                            <polygon points="12,152 22,163.5 12,175 1,163.5" fill="#2f2027" stroke="rgba(240,178,198,0.32)" stroke-width="0.8"/>
+                                            <polygon points="12,312 22,323.5 12,335 1,323.5" fill="#2f2027" stroke="rgba(240,178,198,0.32)" stroke-width="0.8"/>
+                                            <g fill="#947a82" stroke="#080406" stroke-width="0.6">
+                                                <circle cx="182" cy="69" r="2"/><circle cx="132" cy="69" r="1.7"/><circle cx="74" cy="69" r="1.7"/><circle cx="42" cy="69" r="2"/>
+                                                <circle cx="182" cy="163.5" r="2.6"/><circle cx="148" cy="163.5" r="2"/><circle cx="98" cy="163.5" r="2.3"/><circle cx="48" cy="163.5" r="2"/>
+                                                <circle cx="182" cy="244" r="2.6"/><circle cx="140" cy="244" r="2"/><circle cx="94" cy="244" r="2.3"/>
+                                                <circle cx="182" cy="323.5" r="2.6"/><circle cx="148" cy="323.5" r="2"/><circle cx="98" cy="323.5" r="2.3"/><circle cx="48" cy="323.5" r="2"/>
+                                            </g>
+                                        </g>
+
+                                        <g stroke="rgba(255,228,236,0.09)" stroke-width="0.65" stroke-linecap="round">
+                                            <line x1="128" y1="202" x2="168" y2="213"/>
+                                            <line x1="42" y1="112" x2="72" y2="124"/>
+                                            <line x1="118" y1="424" x2="156" y2="410"/>
+                                            <line x1="36" y1="382" x2="62" y2="396"/>
+                                        </g>
+                                        <path d="M36,192 L78,192 L88,204 M160,192 L118,192 L108,204 M160,304 L118,304 L104,292" fill="none" stroke="rgba(221,84,126,0.24)" stroke-width="0.8"/>
+                                    </svg>
+                                    <div class="door-panel door-panel--top">
+                                        <span class="door-etch">// gate.02 · sealed</span>
+                                    </div>
+                                    <div class="door-panel door-panel--bot">
+                                        <span class="door-rune">├──┴──┤<br>│ seal │<br>└─────┘</span>
+                                    </div>
+                                    <div class="door-edge-trim"></div>
+                                </div>
+                                <div class="door-thickness"></div>
+                            </div>
+                        </div>
+
+                        <div class="portal-seam-glow" id="portalSeamGlow" aria-hidden="true"></div>
+                    </div>
+
+                    <!-- ПЛАН 5: Тяжёлые асимметричные кованые металлические цепи (динамический viewBox без искажений!) -->
+                    <svg
+                        class="portal-chains-svg"
+                        id="portalChainsSvg"
+                        viewBox="0 0 480 620"
+                        preserveAspectRatio="xMidYMid meet"
+                        aria-hidden="true"
+                    >
+                        <defs>
+                            <linearGradient id="chainIronGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#a8939b"/>
+                                <stop offset="18%" stop-color="#604f57"/>
+                                <stop offset="48%" stop-color="#22191e"/>
+                                <stop offset="76%" stop-color="#130d11"/>
+                                <stop offset="100%" stop-color="#704e5b"/>
+                            </linearGradient>
+                            <linearGradient id="chainIronDarkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#726168"/>
+                                <stop offset="28%" stop-color="#352a30"/>
+                                <stop offset="68%" stop-color="#140e12"/>
+                                <stop offset="100%" stop-color="#48303a"/>
+                            </linearGradient>
+                            <linearGradient id="chainSpecGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#fff0f5" stop-opacity="0.9"/>
+                                <stop offset="34%" stop-color="#d89ab0" stop-opacity="0.4"/>
+                                <stop offset="100%" stop-color="#2a1d22" stop-opacity="0"/>
+                            </linearGradient>
+                            <linearGradient id="chainBounceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+                                <stop offset="66%" stop-color="#8d1b42" stop-opacity="0.18"/>
+                                <stop offset="100%" stop-color="#dd547e" stop-opacity="0.52"/>
+                            </linearGradient>
+                            <radialGradient id="shackleGrad" cx="32%" cy="28%" r="72%">
+                                <stop offset="0%" stop-color="#b49ea6"/>
+                                <stop offset="36%" stop-color="#493840"/>
+                                <stop offset="76%" stop-color="#1c1318"/>
+                                <stop offset="100%" stop-color="#090507"/>
+                            </radialGradient>
+                        </defs>
+                        <g id="portalChainsBack"></g>
+                        <g id="portalShackles"></g>
+                        <g id="portalChainsGroup"></g>
+                    </svg>
+
+                    <!-- ПЛАН 5B: Центральное физическое крепление (засов-скоба) и висячий механический замок -->
+                    <div class="lock-assembly" id="lockAssembly">
+
+                        <!-- Кованая пластина-пробой, приболченная поперёк стыка обеих створок -->
+                        <div class="lock-mount" aria-hidden="true">
+                            <span class="lock-mount-plate">
+                                <span class="mount-bolt mount-bolt--l"></span>
+                                <span class="mount-bolt mount-bolt--r"></span>
+                            </span>
+                            <span class="lock-mount-staple"></span>
+                        </div>
+
+                        <section class="portal-lock is-sealed" id="portalLock" aria-label="Висячий механічний кодовий замок">
+
+                            <!-- Массивная кованая U-дужка, продетая в центральную скобу ворот -->
+                            <div class="lock-shackle" aria-hidden="true">
+                                <svg class="lock-shackle-svg" viewBox="0 0 120 56" preserveAspectRatio="xMidYMid meet">
+                                    <defs>
+                                        <linearGradient id="shackleMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#281d22"/>
+                                            <stop offset="22%" stop-color="#9e8790"/>
+                                            <stop offset="48%" stop-color="#4a3940"/>
+                                            <stop offset="78%" stop-color="#b6a0a8"/>
+                                            <stop offset="100%" stop-color="#1d1418"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <!-- Тень дужки -->
+                                    <path d="M26,56 L26,28 A34,24 0 0 1 94,28 L94,56" fill="none" stroke="rgba(0,0,0,0.72)" stroke-width="16" stroke-linecap="round"/>
+                                    <!-- Тёмная стальная окантовка -->
+                                    <path d="M26,56 L26,26 A34,22 0 0 1 94,26 L94,56" fill="none" stroke="#0c070a" stroke-width="14.5"/>
+                                    <!-- Основное кованое тело дужки -->
+                                    <path d="M26,56 L26,26 A34,22 0 0 1 94,26 L94,56" fill="none" stroke="url(#shackleMetal)" stroke-width="11"/>
+                                    <!-- Блик по гребню -->
+                                    <path d="M31,52 L31,26 A29,18 0 0 1 89,26" fill="none" stroke="rgba(255,238,244,0.48)" stroke-width="1.6"/>
+                                    <!-- Воротники входа дужки в корпус -->
+                                    <rect x="17" y="47" width="18" height="9" rx="1.5" fill="#2c1e24" stroke="rgba(216,162,180,0.42)" stroke-width="0.9"/>
+                                    <rect x="85" y="47" width="18" height="9" rx="1.5" fill="#2c1e24" stroke="rgba(216,162,180,0.42)" stroke-width="0.9"/>
+                                </svg>
+                            </div>
+
+                            <!-- Боковые проушины для крепления цепей -->
+                            <span class="lock-lug lock-lug--tl" aria-hidden="true"></span>
+                            <span class="lock-lug lock-lug--tr" aria-hidden="true"></span>
+                            <span class="lock-lug lock-lug--bl" aria-hidden="true"></span>
+                            <span class="lock-lug lock-lug--br" aria-hidden="true"></span>
+
+                            <!-- Боковые вращающиеся шестерни (без тяжёлого CSS drop-shadow!) -->
+                            <svg class="lock-gear lock-gear--left" id="lockGearLeft" viewBox="0 0 80 80" aria-hidden="true">
+                                <circle cx="40" cy="40" r="36" fill="rgba(0,0,0,0.52)"/>
+                                <path d="M35,3 h10 l2.5,8.5 a27,27 0 0 1 7.5,3 l8,-4.5 l7,7 l-4.5,8 a27,27 0 0 1 3,7.5 l8.5,2.5 v10 l-8.5,2.5 a27,27 0 0 1 -3,7.5 l4.5,8 l-7,7 l-8,-4.5 a27,27 0 0 1 -7.5,3 l-2.5,8.5 h-10 l-2.5,-8.5 a27,27 0 0 1 -7.5,-3 l-8,4.5 l-7,-7 l4.5,-8 a27,27 0 0 1 -3,-7.5 l-8.5,-2.5 v-10 l8.5,-2.5 a27,27 0 0 1 3,-7.5 l-4.5,-8 l7,-7 l8,4.5 a27,27 0 0 1 7.5,-3 z"
+                                      fill="#24181e" stroke="rgba(220,164,182,0.44)" stroke-width="1.3"/>
+                                <circle cx="40" cy="40" r="21" fill="#120b0f" stroke="rgba(168,120,136,0.34)" stroke-width="1.4"/>
+                                <g stroke="#2a1b22" stroke-width="4.5">
+                                    <line x1="40" y1="20" x2="40" y2="60"/>
+                                    <line x1="20" y1="40" x2="60" y2="40"/>
+                                    <line x1="26" y1="26" x2="54" y2="54"/>
+                                    <line x1="54" y1="26" x2="26" y2="54"/>
+                                </g>
+                                <circle cx="40" cy="40" r="9.5" fill="#322129" stroke="rgba(240,182,200,0.44)" stroke-width="1.2"/>
+                                <circle cx="40" cy="40" r="4" fill="#0d070a" stroke="rgba(221,84,126,0.52)" stroke-width="1"/>
+                            </svg>
+                            <svg class="lock-gear lock-gear--right" id="lockGearRight" viewBox="0 0 80 80" aria-hidden="true">
+                                <circle cx="40" cy="40" r="36" fill="rgba(0,0,0,0.52)"/>
+                                <path d="M35,3 h10 l2.5,8.5 a27,27 0 0 1 7.5,3 l8,-4.5 l7,7 l-4.5,8 a27,27 0 0 1 3,7.5 l8.5,2.5 v10 l-8.5,2.5 a27,27 0 0 1 -3,7.5 l4.5,8 l-7,7 l-8,-4.5 a27,27 0 0 1 -7.5,3 l-2.5,8.5 h-10 l-2.5,-8.5 a27,27 0 0 1 -7.5,-3 l-8,4.5 l-7,-7 l4.5,-8 a27,27 0 0 1 -3,-7.5 l-8.5,-2.5 v-10 l8.5,-2.5 a27,27 0 0 1 3,-7.5 l-4.5,-8 l7,-7 l8,4.5 a27,27 0 0 1 7.5,-3 z"
+                                      fill="#24181e" stroke="rgba(220,164,182,0.44)" stroke-width="1.3"/>
+                                <circle cx="40" cy="40" r="21" fill="#120b0f" stroke="rgba(168,120,136,0.34)" stroke-width="1.4"/>
+                                <g stroke="#2a1b22" stroke-width="4.5">
+                                    <line x1="40" y1="20" x2="40" y2="60"/>
+                                    <line x1="20" y1="40" x2="60" y2="40"/>
+                                    <line x1="26" y1="26" x2="54" y2="54"/>
+                                    <line x1="54" y1="26" x2="26" y2="54"/>
+                                </g>
+                                <circle cx="40" cy="40" r="9.5" fill="#322129" stroke="rgba(240,182,200,0.44)" stroke-width="1.2"/>
+                                <circle cx="40" cy="40" r="4" fill="#0d070a" stroke="rgba(221,84,126,0.52)" stroke-width="1"/>
+                            </svg>
+
+                            <!-- Выдвижные стальные ригели-засовы -->
+                            <span class="lock-latch lock-latch--left" aria-hidden="true"></span>
+                            <span class="lock-latch lock-latch--right" aria-hidden="true"></span>
+
+                            <!-- Объёмная нижняя грань корпуса (реальная толщина замка) -->
+                            <span class="lock-chassis-depth" aria-hidden="true"></span>
+
+                            <div class="portal-lock-body">
+                                <div class="portal-lock-bevel" aria-hidden="true"></div>
+                                <div class="portal-lock-sweep" aria-hidden="true"></div>
+                                <div class="portal-lock-glint" aria-hidden="true"></div>
+
+                                <span class="lock-bolt lock-bolt--tl" aria-hidden="true"></span>
+                                <span class="lock-bolt lock-bolt--tr" aria-hidden="true"></span>
+                                <span class="lock-bolt lock-bolt--ml" aria-hidden="true"></span>
+                                <span class="lock-bolt lock-bolt--mr" aria-hidden="true"></span>
+                                <span class="lock-bolt lock-bolt--bl" aria-hidden="true"></span>
+                                <span class="lock-bolt lock-bolt--br" aria-hidden="true"></span>
+
+                                <div class="portal-lock-header">
+                                    <div class="lock-nameplate">
+                                        <span class="lock-nameplate-rivet" aria-hidden="true"></span>
+                                        <span class="portal-lock-label">ВВЕДИ НАШУ ДАТУ</span>
+                                        <span class="lock-nameplate-rivet" aria-hidden="true"></span>
+                                    </div>
+                                    <div class="lock-jewels" id="lockJewels" aria-hidden="true">
+                                        <span class="lock-jewel" data-jewel="0"></span>
+                                        <span class="lock-jewel" data-jewel="1"></span>
+                                        <span class="lock-jewel-sep">·</span>
+                                        <span class="lock-jewel" data-jewel="2"></span>
+                                        <span class="lock-jewel" data-jewel="3"></span>
+                                    </div>
+                                    <span class="portal-lock-format" aria-hidden="true">ДД · ММ</span>
+                                </div>
+
+                                <!-- Утопленный отсек с защитным стеклом, осью и 4 барабанами -->
+                                <div class="drum-bay" id="drumBay">
+                                    <span class="drum-axle drum-axle--left" aria-hidden="true"></span>
+                                    <span class="drum-axle drum-axle--right" aria-hidden="true"></span>
+
+                                    <div class="portal-drums" id="portalDrums" role="group" aria-label="Кодовий замок з 4 барабанів">
+                                        <div class="drum" data-drum="0">
+                                            <button type="button" class="drum-btn drum-btn--up" data-dir="1" tabindex="-1" aria-label="Збільшити першу цифру">▲</button>
+                                            <div class="drum-window" role="spinbutton" tabindex="-1" aria-valuemin="0" aria-valuemax="9" aria-valuenow="0" aria-label="Цифра 1">
+                                                <span class="drum-cylinder-shade" aria-hidden="true"></span>
+                                                <span class="drum-ghost drum-ghost--prev" aria-hidden="true">9</span>
+                                                <span class="drum-value">0</span>
+                                                <span class="drum-ghost drum-ghost--next" aria-hidden="true">1</span>
+                                                <span class="drum-glass" aria-hidden="true"></span>
+                                            </div>
+                                            <button type="button" class="drum-btn drum-btn--down" data-dir="-1" tabindex="-1" aria-label="Зменшити першу цифру">▼</button>
+                                        </div>
+                                        <div class="drum" data-drum="1">
+                                            <button type="button" class="drum-btn drum-btn--up" data-dir="1" tabindex="-1" aria-label="Збільшити другу цифру">▲</button>
+                                            <div class="drum-window" role="spinbutton" tabindex="-1" aria-valuemin="0" aria-valuemax="9" aria-valuenow="0" aria-label="Цифра 2">
+                                                <span class="drum-cylinder-shade" aria-hidden="true"></span>
+                                                <span class="drum-ghost drum-ghost--prev" aria-hidden="true">9</span>
+                                                <span class="drum-value">0</span>
+                                                <span class="drum-ghost drum-ghost--next" aria-hidden="true">1</span>
+                                                <span class="drum-glass" aria-hidden="true"></span>
+                                            </div>
+                                            <button type="button" class="drum-btn drum-btn--down" data-dir="-1" tabindex="-1" aria-label="Зменшити другу цифру">▼</button>
+                                        </div>
+                                        <span class="drums-sep" aria-hidden="true">
+                                            <span class="drums-sep-dot"></span>
+                                            <span class="drums-sep-dot"></span>
+                                        </span>
+                                        <div class="drum" data-drum="2">
+                                            <button type="button" class="drum-btn drum-btn--up" data-dir="1" tabindex="-1" aria-label="Збільшити третю цифру">▲</button>
+                                            <div class="drum-window" role="spinbutton" tabindex="-1" aria-valuemin="0" aria-valuemax="9" aria-valuenow="0" aria-label="Цифра 3">
+                                                <span class="drum-cylinder-shade" aria-hidden="true"></span>
+                                                <span class="drum-ghost drum-ghost--prev" aria-hidden="true">9</span>
+                                                <span class="drum-value">0</span>
+                                                <span class="drum-ghost drum-ghost--next" aria-hidden="true">1</span>
+                                                <span class="drum-glass" aria-hidden="true"></span>
+                                            </div>
+                                            <button type="button" class="drum-btn drum-btn--down" data-dir="-1" tabindex="-1" aria-label="Зменшити третю цифру">▼</button>
+                                        </div>
+                                        <div class="drum" data-drum="3">
+                                            <button type="button" class="drum-btn drum-btn--up" data-dir="1" tabindex="-1" aria-label="Збільшити четверту цифру">▲</button>
+                                            <div class="drum-window" role="spinbutton" tabindex="-1" aria-valuemin="0" aria-valuemax="9" aria-valuenow="0" aria-label="Цифра 4">
+                                                <span class="drum-cylinder-shade" aria-hidden="true"></span>
+                                                <span class="drum-ghost drum-ghost--prev" aria-hidden="true">9</span>
+                                                <span class="drum-value">0</span>
+                                                <span class="drum-ghost drum-ghost--next" aria-hidden="true">1</span>
+                                                <span class="drum-glass" aria-hidden="true"></span>
+                                            </div>
+                                            <button type="button" class="drum-btn drum-btn--down" data-dir="-1" tabindex="-1" aria-label="Зменшити четверту цифру">▼</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Физический рычаг-засов на корпусе замка (отдельное подтверждение!) -->
+                                <div class="portal-lever-housing">
+                                    <span class="lever-rail" aria-hidden="true"></span>
+                                    <button type="button" class="portal-unlock-btn portal-lever" id="portalUnlockBtn" tabindex="-1">
+                                        <span class="lever-grip" aria-hidden="true"></span>
+                                        <span class="portal-unlock-orn" aria-hidden="true">◈</span>
+                                        <span>ВІДКРИТИ</span>
+                                        <span class="portal-unlock-orn" aria-hidden="true">◈</span>
+                                        <span class="lever-grip" aria-hidden="true"></span>
+                                    </button>
+                                </div>
+
+                                <p class="portal-feedback" id="portalFeedback" role="status" aria-live="polite"></p>
+
+                                <!-- ОТКИДНАЯ ЗАЩИТНАЯ КРЫШКА (Состояние 1: скрывает механизм до нажатия) -->
+                                <button
+                                    type="button"
+                                    class="lock-cover"
+                                    id="lockCover"
+                                    aria-expanded="false"
+                                    aria-controls="portalDrums"
+                                    aria-label="Натисни на замок, щоб відкрити захисну кришку"
+                                >
+                                    <svg class="lock-cover-svg" viewBox="0 0 280 240" preserveAspectRatio="none" aria-hidden="true">
+                                        <defs>
+                                            <linearGradient id="coverSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#3c2a33"/>
+                                                <stop offset="32%" stop-color="#22161c"/>
+                                                <stop offset="68%" stop-color="#110a0e"/>
+                                                <stop offset="100%" stop-color="#2f1e26"/>
+                                            </linearGradient>
+                                            <radialGradient id="coverSealGlow" cx="50%" cy="50%" r="50%">
+                                                <stop offset="0%" stop-color="#ffe6ef"/>
+                                                <stop offset="32%" stop-color="#dd547e"/>
+                                                <stop offset="72%" stop-color="#5a0e29"/>
+                                                <stop offset="100%" stop-color="#12060a" stop-opacity="0"/>
+                                            </radialGradient>
+                                        </defs>
+                                        <!-- Внешняя бронированная пластина крышки -->
+                                        <rect x="6" y="6" width="268" height="228" rx="4" fill="url(#coverSteel)" stroke="rgba(220,164,182,0.34)" stroke-width="1.5"/>
+                                        <rect x="15" y="15" width="250" height="210" rx="2" fill="none" stroke="rgba(168,112,130,0.28)" stroke-width="1"/>
+                                        <!-- Диагональные кованые перемычки -->
+                                        <g stroke="rgba(216,156,174,0.12)" stroke-width="2">
+                                            <line x1="16" y1="16" x2="264" y2="224"/>
+                                            <line x1="264" y1="16" x2="16" y2="224"/>
+                                        </g>
+                                        <!-- Угловые накладки и заклёпки -->
+                                        <g fill="#2d1e25" stroke="rgba(224,166,184,0.32)" stroke-width="1">
+                                            <polygon points="8,8 48,8 8,48"/>
+                                            <polygon points="272,8 232,8 272,48"/>
+                                            <polygon points="8,232 48,232 8,192"/>
+                                            <polygon points="272,232 232,232 272,192"/>
+                                        </g>
+                                        <!-- Центральная готическая розетка-замок -->
+                                        <g transform="translate(140,120)">
+                                            <circle r="58" fill="#0d070a" stroke="rgba(216,158,176,0.42)" stroke-width="1.8"/>
+                                            <circle r="48" fill="none" stroke="rgba(221,84,126,0.38)" stroke-width="1.1" stroke-dasharray="6 4"/>
+                                            <circle r="34" fill="#180d13" stroke="rgba(224,166,184,0.32)" stroke-width="1.2"/>
+                                            <!-- Лучи -->
+                                            <g stroke="rgba(224,166,184,0.24)" stroke-width="1">
+                                                <line x1="-56" y1="0" x2="56" y2="0"/>
+                                                <line x1="0" y1="-56" x2="0" y2="56"/>
+                                                <line x1="-39" y1="-39" x2="39" y2="39"/>
+                                                <line x1="39" y1="-39" x2="-39" y2="39"/>
+                                            </g>
+                                            <!-- Замочная скважина с мягким бордовым ядром -->
+                                            <circle r="22" fill="url(#coverSealGlow)" opacity="0.46"/>
+                                            <path d="M-6,-4 A9,9 0 1 1 6,-4 L8,18 L-8,18 Z" fill="#070305" stroke="rgba(247,162,188,0.52)" stroke-width="1.2"/>
+                                            <circle cy="-6" r="3" fill="#dd547e"/>
+                                        </g>
+                                        <!-- Боковой шарнир (слева) и защёлка (справа) -->
+                                        <g fill="#423038" stroke="rgba(224,166,184,0.38)" stroke-width="0.9">
+                                            <rect x="0" y="38" width="9" height="32" rx="2"/>
+                                            <rect x="0" y="170" width="9" height="32" rx="2"/>
+                                            <rect x="266" y="102" width="12" height="36" rx="2" fill="#5e4650"/>
+                                        </g>
+                                        <!-- Следы времени и царапины -->
+                                        <g stroke="rgba(255,232,240,0.09)" stroke-width="0.8" stroke-linecap="round">
+                                            <line x1="42" y1="62" x2="86" y2="48"/>
+                                            <line x1="196" y1="184" x2="238" y2="170"/>
+                                            <line x1="56" y1="176" x2="82" y2="194"/>
+                                        </g>
+                                    </svg>
+                                    <span class="lock-cover-glint" aria-hidden="true"></span>
+                                </button>
+                            </div>
+                        </section>
+
+                        <!-- Минималистичная украинская подсказка (меняется с «Натисни на замок» на «Введи нашу дату») -->
+                        <p class="portal-hint" id="portalHint" aria-live="polite">Натисни на замок</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <canvas class="portal-fx-canvas" id="portalFxCanvas" aria-hidden="true"></canvas>
+        <div class="portal-flash" id="portalFlash" aria-hidden="true"></div>
+
+        <section class="scene-envelope" id="envelopeScene" aria-label="Секретний конверт" aria-hidden="true">
+
+            <div class="envelope-motes" id="envelopeMotes" aria-hidden="true"></div>
+
+            <div class="envelope-code-frame" aria-hidden="true">
+                <span class="env-cf-corner env-cf-corner--tl">┌─</span>
+                <span class="env-cf-corner env-cf-corner--tr">─┐</span>
+                <span class="env-cf-corner env-cf-corner--bl">└─</span>
+                <span class="env-cf-corner env-cf-corner--br">─┘</span>
+                <span class="env-cf-tag env-cf-tag--top">/* sealed::letter_01 · 0x2206 */</span>
+                <span class="env-cf-tag env-cf-tag--bottom">open() =&gt; bloom(rosa);</span>
+                <span class="env-cf-rail env-cf-rail--left">┼<br>│<br>·</span>
+                <span class="env-cf-rail env-cf-rail--right">┼<br>│<br>·</span>
+            </div>
+
+            <p class="envelope-intrigue" id="envelopeIntrigue" aria-live="polite" aria-hidden="true"></p>
+
+            <div class="envelope-stage" id="envelopeStage">
+                <div class="envelope-aura" id="envelopeAura" aria-hidden="true"></div>
+
+                <button
+                    type="button"
+                    class="envelope-trigger"
+                    id="envelopeTrigger"
+                    aria-label="Конверт. Торкнися, щоб відкрити"
+                    aria-disabled="true"
+                >
+                    <span class="envelope-visual" id="envelopeVisual" aria-hidden="true">
+                        <span class="envelope-light-spill" id="envelopeLightSpill"></span>
+                        <span class="envelope-interior" id="envelopeInterior">
+                            <span class="envelope-inner-glow"></span>
+                            <span class="envelope-inner-code" id="envelopeInnerCode"></span>
+                            <span class="envelope-inner-shimmer"></span>
+                        </span>
+                        <span class="envelope-embers" id="envelopeEmbers"></span>
+                        <span class="envelope-flap" id="envelopeFlap">
+                            <span class="envelope-flap-fill"></span>
+                            <span class="envelope-flap-grid" id="envelopeFlapGrid"></span>
+                        </span>
+                        <span class="envelope-frame" id="envelopeFrame"></span>
+                        <span class="envelope-heart" id="envelopeHeart"></span>
+                    </span>
+                </button>
+            </div>
+
+            <p class="envelope-hint" id="envelopeHint" aria-hidden="true">
+                <span class="envelope-hint-ornament">·</span>
+                <span>Торкнися, щоб відкрити</span>
+                <span class="envelope-hint-ornament">·</span>
+            </p>
+
+        </section>
+
+        <section class="scene-rose" id="roseScene" aria-label="Троянда з ASCII-символів" aria-hidden="true">
+
+            <div class="rose-motes" id="roseMotes" aria-hidden="true"></div>
+
+            <div class="rose-code-frame" aria-hidden="true">
+                <span class="rose-cf-header">┌── [ specimen::rosa.ascii ] ── 0x2206 ──┐</span>
+                <span class="rose-cf-corner rose-cf-corner--bl">└─ // flora.code</span>
+                <span class="rose-cf-corner rose-cf-corner--br">always(you); ─┘</span>
+                <span class="rose-cf-rail rose-cf-rail--left">·<br>│<br>┼<br>│<br>·</span>
+                <span class="rose-cf-rail rose-cf-rail--right">·<br>│<br>┼<br>│<br>·</span>
+            </div>
+
+            <div class="rose-stage" id="roseStage">
+                <div class="rose-aura" id="roseAura" aria-hidden="true"></div>
+
+                <div class="rose-assembly" id="roseAssembly">
+                    <canvas class="rose-canvas" id="roseCanvas" aria-hidden="true"></canvas>
+                    <div class="rose-stem-layer" id="roseStem" aria-hidden="true"></div>
+                    <div class="rose-leaves-layer" id="roseLeaves" aria-hidden="true"></div>
+                    <div class="rose-head" id="roseHead" aria-hidden="true">
+                        <div class="rose-bloom-state" data-bloom="0"></div>
+                        <div class="rose-bloom-state" data-bloom="1"></div>
+                        <div class="rose-bloom-state" data-bloom="2"></div>
+                        <div class="rose-bloom-state" data-bloom="3"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rose-compliment" id="roseCompliment" aria-live="polite" aria-hidden="true">
+                <span class="rose-compliment-glow" aria-hidden="true"></span>
+                <p class="rose-compliment-text" id="roseComplimentText"></p>
+            </div>
+
+            <p class="rose-hint" id="roseHint" aria-hidden="true">
+                <span class="rose-hint-ornament">·</span>
+                <span>Торкнися екрана, щоб продовжити</span>
+                <span class="rose-hint-ornament">·</span>
+            </p>
+
+            <button
+                type="button"
+                class="rose-continue-hit"
+                id="roseContinueBtn"
+                aria-label="Торкнися екрана, щоб продовжити"
+                aria-disabled="true"
+                tabindex="-1"
+            ></button>
+
+        </section>
+
+        <canvas class="dissolve-canvas" id="dissolveCanvas" aria-hidden="true"></canvas>
+
+        <section class="scene-memories" id="memoriesScene" aria-label="Стопка наших фотографій" aria-hidden="true">
+
+            <div class="memories-aura" aria-hidden="true"></div>
+
+            <div class="memories-shell" id="memoriesShell">
+
+                <header class="memories-header" id="memoriesHeader">
+                    <div class="memories-meta-row">
+                        <span class="memories-counter code-art-text" id="memoriesCounter">00 / 00</span>
+                        <span class="memories-collection-label code-art-text">наші фото</span>
+                        <span class="memories-date code-art-text" id="memoriesDate" aria-hidden="true"></span>
+                    </div>
+                    <div class="memories-progress" id="memoriesProgress" role="tablist" aria-label="Навігація фотографіями"></div>
+                </header>
+
+                <div class="memories-viewer photo-stack-viewer" id="memoriesViewer">
+
+                    <div class="photo-stack-stage" id="photoStackStage">
+
+                        <!-- Бічні області натискання для перелистування стопки -->
+                        <button
+                            type="button"
+                            class="stack-tap-zone stack-tap-zone--prev"
+                            id="stackTapPrev"
+                            aria-label="Попереднє фото"
+                            hidden
+                        ></button>
+                        <button
+                            type="button"
+                            class="stack-tap-zone stack-tap-zone--next"
+                            id="stackTapNext"
+                            aria-label="Наступне фото"
+                            hidden
+                        ></button>
+
+                        <!-- Центральна стопка фізичних фотографій -->
+                        <div class="photo-stack memories-frame" id="memoriesFrame" aria-label="Стопка наших фотографій">
+                            <div class="photo-stack-deck" id="photoStackDeck"></div>
+
+                            <button
+                                type="button"
+                                class="memories-zoom-btn stack-zoom-btn"
+                                id="memoryZoomBtn"
+                                aria-label="Відкрити фото на весь екран"
+                                title="Відкрити фото"
+                            >
+                                <span class="memories-zoom-icon" aria-hidden="true">⤢</span>
+                            </button>
+
+                            <div class="memories-sub-nav" id="memorySubNav" aria-label="Кадри цього спогаду" hidden></div>
+
+                            <!-- Стан завершення стопки (замість нескінченного циклу) -->
+                            <div class="stack-complete-card" id="stackCompleteCard" aria-live="polite" hidden>
+                                <span class="stack-complete-glyph code-tone--rose" aria-hidden="true">✦</span>
+                                <p class="stack-complete-tag code-art-text">for my girl</p>
+                                <h2 class="stack-complete-title">Усі наші миті переглянуто</h2>
+                                <p class="stack-complete-text">Кожен знімок у цій стопці — частинка нашої історії. Дякую, що ти поруч.</p>
+                                <div class="stack-complete-actions">
+                                    <button type="button" class="stack-action-btn stack-action-btn--primary" id="stackBackToLastBtn">
+                                        Повернутися до фото
+                                    </button>
+                                    <button type="button" class="stack-action-btn" id="stackRestartBtn">
+                                        З самого початку
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="memories-empty" id="memoriesEmpty" hidden>
+                                <span class="memories-empty-glyph code-tone--spark" aria-hidden="true">✦</span>
+                                <p class="memories-empty-tag code-art-text">for my girl</p>
+                                <p class="memories-empty-title">Наші фотографії вже чекають свого часу…</p>
+                                <p class="memories-empty-sub code-art-text">Тут скоро з’являться наші найдорожчі миті</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Підпис-спогад, пов’язаний із поточним знімком -->
+                    <div class="memories-caption stack-caption" id="memoryCaption" aria-live="polite">
+                        <div class="memories-caption-meta" id="memoryCaptionMeta">
+                            <span class="memories-number code-art-text" id="memoryNumber">01</span>
+                            <span class="memories-caption-rule" aria-hidden="true"></span>
+                            <span class="memories-caption-glyph code-tone--rose" aria-hidden="true">✦</span>
+                        </div>
+                        <h2 class="memories-title" id="memoryTitle"></h2>
+                        <p class="memories-text" id="memoryText"></p>
+                    </div>
+
+                </div>
+
+                <footer class="memories-controls" id="memoriesControls">
+                    <button
+                        type="button"
+                        class="mem-nav-btn mem-nav-btn--prev"
+                        id="memoryPrevBtn"
+                        aria-label="Попереднє фото"
+                        aria-disabled="true"
+                    >
+                        <span aria-hidden="true">‹</span>
+                    </button>
+
+                    <p class="memories-hint code-art-text" id="memoriesHint">
+                        <span class="memories-hint-ornament" aria-hidden="true">·</span>
+                        <span id="memoriesHintText">Перебирай фото, як у руках</span>
+                        <span class="memories-hint-ornament" aria-hidden="true">·</span>
+                    </p>
+
+                    <button
+                        type="button"
+                        class="mem-nav-btn mem-nav-btn--next"
+                        id="memoryNextBtn"
+                        aria-label="Наступне фото"
+                        aria-disabled="true"
+                    >
+                        <span aria-hidden="true">›</span>
+                    </button>
+                </footer>
+
+            </div>
+
+        </section>
+
+        <section class="scene-letter" id="letterScene" aria-label="Особистий лист" aria-hidden="true">
+
+            <div class="letter-aura" aria-hidden="true"></div>
+            <canvas class="letter-ambient-canvas" id="letterAmbientCanvas" aria-hidden="true"></canvas>
+
+            <div class="letter-scroll" id="letterScroll">
+                <article class="letter-sheet" id="letterSheet" aria-live="polite">
+                    <span class="letter-paper-grain" aria-hidden="true"></span>
+                    <span class="letter-paper-light" aria-hidden="true"></span>
+                    <span class="letter-paper-edge" aria-hidden="true"></span>
+                    <span class="letter-inner-frame" aria-hidden="true">
+                        <span class="letter-corner letter-corner--tl"></span>
+                        <span class="letter-corner letter-corner--tr"></span>
+                        <span class="letter-corner letter-corner--bl"></span>
+                        <span class="letter-corner letter-corner--br"></span>
+                    </span>
+
+                    <div class="letter-header-ornament" data-letter-step="0" aria-hidden="true">
+                        <span class="letter-ornament-line"></span>
+                        <span class="letter-ornament-core">
+                            <span class="letter-ornament-glyph">✦</span>
+                            <span class="letter-ornament-code code-art-text">22 · 06</span>
+                            <span class="letter-ornament-glyph">✦</span>
+                        </span>
+                        <span class="letter-ornament-line"></span>
+                    </div>
+
+                    <div class="letter-body" id="letterBody">
+                        <p class="letter-salutation" data-letter-step="1">Нась</p>
+
+                        <p class="letter-paragraph" data-letter-step="2">дякую тобі за все в цьому році, ти показала мені справжню любов і турботу, не давно нам було пів року і цей час став найкращим в моєму житті.</p>
+
+                        <p class="letter-paragraph" data-letter-step="3">Ще рік назад я і не міг подумати що ти будеш разом зі мною і я безмежно радий що ти є в моєму житті, я надіюсь що ти в ньому залишишся до наступного року і дальші.</p>
+
+                        <p class="letter-paragraph" data-letter-step="4">Пам'ятаєш як ми переживали про відносини коли ти в Богуславі будеш а виявилося що ми не просто змогли пройти цю дистанцію а й не мали ні єдиною сварки.</p>
+
+                        <p class="letter-paragraph" data-letter-step="5">І в цей момент коли новий рік вже дуже близько хочу тобі сказати що ти стала найбільшим коханням в моєму житті і стала його сенсом.</p>
+
+                        <div class="letter-closing-wrap" data-letter-step="6">
+                            <span class="letter-closing-rule" aria-hidden="true"></span>
+                            <p class="letter-closing">Я люблю тебе моя маленька з Новим роком.</p>
+                            <span class="letter-closing-spark" aria-hidden="true">✦</span>
+                        </div>
+                    </div>
+
+                    <footer class="letter-footer" data-letter-step="7">
+                        <button type="button" class="letter-return-btn" id="letterReturnBtn" aria-label="Повернутися до фотографій">
+                            <span aria-hidden="true">‹</span>
+                            <span>Повернутися до фото</span>
+                        </button>
+                    </footer>
+                </article>
+            </div>
+
+        </section>
+
+        <div
+            class="memory-lightbox"
+            id="memoryLightbox"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Повноекранний перегляд фотографії"
+            aria-hidden="true"
+        >
+            <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+
+            <div class="lightbox-topbar">
+                <span class="lightbox-counter code-art-text" id="lightboxCounter"></span>
+                <div class="lightbox-actions">
+                    <button
+                        type="button"
+                        class="lightbox-btn"
+                        id="lightboxZoomToggle"
+                        aria-label="Змінити масштаб"
+                        aria-pressed="false"
+                    >
+                        <span aria-hidden="true">＋</span>
+                    </button>
+                    <button
+                        type="button"
+                        class="lightbox-btn lightbox-btn--close"
+                        id="lightboxCloseBtn"
+                        aria-label="Закрити перегляд"
+                    >
+                        <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="lightbox-stage" id="lightboxStage">
+                <div class="lightbox-photo-box" id="lightboxPhotoBox">
+                    <svg class="lightbox-floral-frame" id="lightboxFloralSvg" aria-hidden="true" focusable="false"></svg>
+                <img
+                    class="lightbox-img"
+                    id="lightboxImg"
+                    alt=""
+                    decoding="async"
+                    draggable="false"
+                >
+                </div>
+
+                <button
+                    type="button"
+                    class="lightbox-arrow lightbox-arrow--prev"
+                    id="lightboxPrevBtn"
+                    aria-label="Попереднє фото"
+                    hidden
+                >
+                    <span aria-hidden="true">‹</span>
+                </button>
+                <button
+                    type="button"
+                    class="lightbox-arrow lightbox-arrow--next"
+                    id="lightboxNextBtn"
+                    aria-label="Наступне фото"
+                    hidden
+                >
+                    <span aria-hidden="true">›</span>
+                </button>
+            </div>
+
+            <div class="lightbox-caption-wrap" id="lightboxCaptionWrap">
+                <p class="lightbox-title" id="lightboxTitle"></p>
+                <p class="lightbox-caption" id="lightboxCaption"></p>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="memories.js" defer></script>
+    <script src="script.js" defer></script>
+
+</body>
+</html>

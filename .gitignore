@@ -1,0 +1,22 @@
+# Локальные резервные копии
+backups/
+
+# Временные файлы редакторов
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Системные файлы Windows и macOS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Временные и служебные файлы
+*.log
+*.tmp
+*.bak
+photos/README.md
